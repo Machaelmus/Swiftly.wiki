@@ -75,10 +75,10 @@
     * I can remove any and all likes I have made
 # Following and Followers
 ## Create
-As a logged in user, I should be able to follow another user and other users should be able to follow me
-While on the `/users/:id` page:
-I can click the `follow` button
-So that I or others can follow a user
+* As a logged in user, I should be able to follow another user and other users should be able to follow me
+  * While on the `/users/:id` page:
+    * I can click the `follow` button
+      * So that I or others can follow a user
 ## Read 
 * As a logged in user, I should be able to view all follows I have given and received
   * While on the `/users/:id` page:

@@ -36,5 +36,8 @@
   * While on the `/home` page:
     * I can view all posts 
 ## Update
+* As a logged in user, I should be able to update any and all posts I have created
+  * While on the `/home` & `/profile` page:
+    * I can edit any of my posts 
 ## Delete
 # Replies

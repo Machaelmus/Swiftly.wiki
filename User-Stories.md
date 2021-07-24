@@ -25,3 +25,16 @@
   * While on the `splash` page:
     * I can click on the `Demo User` button to log in and access the site as a registered and authorized user.
       * So that I can test the site without entering credentials.
+# Posts
+## Create
+* As a logged in user, I should be able to create a post
+  * While on the `/home` & `/users/profile` page:
+    * I can type into the clearly marked text box
+      * So that I can create a post
+## Read
+* As a logged in user, I should be bale to view all posts created by myself and others
+  * While on the `/home` page:
+    * I can view all posts 
+## Update
+## Delete
+# Replies

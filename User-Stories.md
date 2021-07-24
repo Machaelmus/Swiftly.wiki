@@ -15,3 +15,8 @@
 * When I enter erroneous information into the log in form
   * I would like to know what information was incorrect
     * So that I can log in again, entering the correct information
+## Log Out
+* As a registered and authorized user, I want to be able to log out of the website via a button
+  * While on any page of the site:
+    * I would like to have access to click a button to log out of my account and be redirected to the splash page
+      * So that I can protect my privacy and keep my information secure

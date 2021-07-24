@@ -18,10 +18,10 @@
 ## Log Out
 * As a registered and authorized user, I want to be able to log out of the website via a button
   * While on any page of the site:
-    * I would like to have access to click a button to log out of my account and be redirected to the splash page
+    * I would like to have access to click a button to log out of my account and be redirected to the `splash` page
       * So that I can protect my privacy and keep my information secure
 ## Demo User
 * As an unregistered and unauthorized user, I would like to have easy access to a button that allows me access to the site without signing up or logging in.
-  * While on the splash page:
+  * While on the `splash` page:
     * I can click on the `Demo User` button to log in and access the site as a registered and authorized user.
       * So that I can test the site without entering credentials.

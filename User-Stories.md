@@ -28,16 +28,19 @@
 # Posts
 ## Create
 * As a logged in user, I should be able to create a post
-  * While on the `/home` & `/users/profile` page:
+  * While on the `/home` & `/users/profile` pages:
     * I can type into the clearly marked text box
       * So that I can create a post
 ## Read
-* As a logged in user, I should be bale to view all posts created by myself and others
+* As a logged in user, I should be able to view all posts created by myself and others
   * While on the `/home` page:
     * I can view all posts 
 ## Update
 * As a logged in user, I should be able to update any and all posts I have created
-  * While on the `/home` & `/profile` page:
+  * While on the `/home` & `users/profile` pages:
     * I can edit any of my posts 
 ## Delete
+* As a logged in user, I should be able to erase any and all posts I have created
+  * While on the `/home` & `/users/profile` pages:
+    * I can erase any of my posts
 # Replies

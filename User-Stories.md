@@ -60,3 +60,16 @@
 * As a logged in user, I should be able to erase a reply that I have made
   * While on the `/posts/:id` page:
     * I can delete any and all replies that I have made to the post
+# Likes of Posts
+## Create
+* As a logged in user, I should be able to like a post that either I or others have made
+  * While on the `/home` & `/posts/:id` pages:
+    * I can like a post
+## Read
+* As a logged in user, I should be able to see any and all posts that I have liked, as well as have my like reflected visually on the individual post
+  * While on the `/home` & `/posts/:id` pages:
+    * I can view all likes I have made
+## Delete 
+* As a logged in user, I should be able to retract any likes I have given
+  * While on the `/home` & `/posts/:id` pages:
+    * I can remove any and all likes I have made

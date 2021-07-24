@@ -44,3 +44,19 @@
   * While on the `/home` & `/users/profile` pages:
     * I can erase any of my posts
 # Replies
+## Create
+* As a logged in user, I should be able to create a reply to a post I or others have made
+  * While on the `/posts/:id` page:
+    * I can create replies to the post
+## Read
+* As a logged in user, I should be able to read replies to all posts created by anyone
+  * While on the `/posts/:id` page:
+    * I can read all replies to the post
+## Update
+* As a logged in user, I should be able to update a reply that I have made
+  * While on the `/posts/:id` page:
+    * I can update any and all replies I have made to the post
+## Delete
+* As a logged in user, I should be able to erase a reply that I have made
+  * While on the `/posts/:id` page:
+    * I can delete any and all replies that I have made to the post
